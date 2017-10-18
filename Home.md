@@ -11,27 +11,32 @@
 4. Stratest requires four arguments to work: the path to the event-B model, the path to the abstraction predicates file, the path to the relevance predicate file and a name for the folder which will contain the results. Examples of `.ebm` files (for the event-B model), `.ap` files (for the abstraction predicates file) and `.rp` (for the relevance predicate file) can be found in the `resources` folder.
 5. Run StraTest by issuing the following commands in a terminal:
 ```
-cd StraTest_jar
-java -jar StraTest.jar resources/eventb/threeBatteries/threeBatteries.ebm resources/eventb/threeBatteries/threeBatteries_default.ap
+java -jar stratest.jar resources/eventb/EL/EL.ebm resources/eventb/EL/APs/ap0.ap resources/eventb/EL/RPs/rp0.rp resultsForEL
 ```
-### Using Source Files
-1. Download and install GIT by following the steps described [here](https://git-scm.com/book/fr/v1/D%C3%A9marrage-rapide-Installation-de-Git).
-2. Download and install ANT by following the steps described [here](http://ant.apache.org/manual/install.html#getBinary).
-3. Clone the GIT repository for the StraTest source code by issuing the following command in a terminal:
+6. The results can be seen in the `resources/results/EL/resultsForEL` folder.
 
-`git clone https://github.com/stratosphr/_StraTest_.git`
+### Using Source Files
+1. Download and install GIT by following the steps described [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+2. Download and install ANT by following the steps described [here](http://ant.apache.org/manual/install.html#getBinary).
+3. Clone the GIT repository for the stratest source code by issuing the following command in a terminal:
+
+```
+git clone https://github.com/stratosphr/stratest2.git .
+```
 
 4. All JAVA files constituting the source code can be found in the `src` folder.
-5. Compile the StraTest source code by issuing the following commands in the terminal:
+5. Compile the stratest source code by issuing the following commands in the terminal:
 ```
-cd _StraTest_
-ant -buildfile stratest.xml -propertyfile stratest.properties
+ant -buildfile build.xml -Djdk.home.1.8="path/to/jdk1.8"
 ```
-6. StraTest requires two arguments to work: the path to the event-B model and the path to the abstraction predicates file. Examples of `.ebm` files (for the event-B model) and `.ap` files can be found in the `resources` folder.
-7. Run the StraTest JAR file by issuing the following command in the terminal:
+Note that `path/to/jdk1.8` must be replaced by the absolute path to your JDK1.8 installation folder.
+
+6. Stratest requires four arguments to work: the path to the event-B model, the path to the abstraction predicates file, the path to the relevance predicate file and a name for the folder which will contain the results. Examples of `.ebm` files (for the event-B model), `.ap` files (for the abstraction predicates file) and `.rp` (for the relevance predicate file) can be found in the `resources` folder.
+7. Run StraTest by issuing the following commands in a terminal:
 ```
-java -jar StraTest.jar resources/eventb/threeBatteries/threeBatteries.ebm resources/eventb/threeBatteries/threeBatteries_default.ap
+java -jar stratest.jar resources/eventb/EL/EL.ebm resources/eventb/EL/APs/ap0.ap resources/eventb/EL/RPs/rp0.rp resultsForEL
 ```
+8. The results can be seen in the `resources/results/EL/resultsForEL` folder.
 
 ***
 
