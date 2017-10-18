@@ -1,14 +1,14 @@
-# **StraTest Installation Procedure**
+# **Stratest Installation Procedure**
 
 ***
 
 ## 1. Linux Systems
 ### Using Executable JAR File
 1. Download and install JAVA SE Development Kit 1.8 from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-2. Download the StraTest zip file from [here](https://github.com/stratosphr/_StraTest_/raw/master/stratest.zip) and extract it by issuing the following command in a terminal:
+2. Download the stratest zip file from [here](https://github.com/stratosphr/stratest2/raw/master/stratest.zip) and extract it by issuing the following command in a terminal:
 `unzip stratest.zip`
-3. The extraction created a StraTest_jar folder containing the `lib` and `resources` folders as well as the executable JAR `StraTest.jar`.
-4. StraTest requires two arguments to work: the path to the event-B model and the path to the abstraction predicates file. Examples of `.ebm` files (for the event-B model) and `.ap` files can be found in the `resources` folder.
+3. The extraction created two folders (`libs` and `resources`) as well as the executable JAR `stratest.jar`.
+4. Stratest requires four arguments to work: the path to the event-B model, the path to the abstraction predicates file, the path to the relevance predicate file and a name for the folder which will contain the results. Examples of `.ebm` files (for the event-B model), `.ap` files (for the abstraction predicates file) and `.rp` (for the relevance predicate file) can be found in the `resources` folder.
 5. Run StraTest by issuing the following commands in a terminal:
 ```
 cd StraTest_jar
