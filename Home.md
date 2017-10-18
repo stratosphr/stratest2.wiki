@@ -43,14 +43,5 @@ java -jar stratest.jar resources/eventb/EL/EL.ebm resources/eventb/EL/APs/ap0.ap
 ## 2. Windows Systems
 ### Using Executable JAR File
 1. Download and install JAVA SE Development Kit 1.8 from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-2. Download the StraTest zip file from [here](https://github.com/stratosphr/_StraTest_/raw/master/stratest.zip) and extract it.
-3. The extraction created a StraTest_jar folder containing the `lib` and `resources` folders as well as the executable JAR `StraTest.jar`.
-4. StraTest requires two arguments to work: the path to the event-B model and the path to the abstraction predicates file. Examples of `.ebm` files (for the event-B model) and `.ap` files can be found in the `resources` folder.
-5. Run StraTest by issuing the following command in a terminal (using `cmd`):
-```
-cd StraTest_jar
-java -jar StraTest.jar resources/eventb/threeBatteries/threeBatteries.ebm resources/eventb/threeBatteries/threeBatteries_default.ap
-```
-### Using Source Files
 
 _Coming soon._
